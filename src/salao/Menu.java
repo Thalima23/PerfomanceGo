@@ -3,7 +3,7 @@ package salao;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-import projeto_final_bloco_01.util.Cores;
+import salao.util.Cores;
 
 public class Menu {
 
