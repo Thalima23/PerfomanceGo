@@ -29,7 +29,7 @@
 
 <br />
 
-O **Projeto Salão (e-commerce)** é um sistema de gestão desenvolvido para simular e administrar operações comuns em uma Farmácia virtual. Oferece funcionalidades como **cadastro**, **listagem**, **consulta**, **atualização** e **remoção** de produtos.
+O **Projeto Salão (e-commerce)** é um sistema de gestão desenvolvido para simular e administrar operações comuns em Salões de beleza. Oferece funcionalidades como **cadastro**, **listagem**, **consulta**, **atualização** e **remoção** de produtos.
 
 O sistema organiza as informações dos produtos — incluindo nome, preço e categoria — garantindo uma experiência de compra segura e eficiente. Seu principal objetivo é automatizar e simplificar o gerenciamento de uma loja online, promovendo agilidade, controle e eficiência no atendimento ao cliente.
 
@@ -44,11 +44,11 @@ Este projeto, desenvolvido em **Java**, foca no estudo e aplicação dos conceit
 
 Além de servir como um simulador funcional, o projeto oferece uma base prática para compreender os princípios fundamentais da POO aplicados a um cenário realista.
 
-<br />
+
 
 ## 2. Funcionalidades do Projeto
 
-<br />
+
 
 1. **Cadastrar Produto:** Adiciona um novo produto ao sistema especificando nome, preço, categoria e demais propriedades relevantes. O identificador do produto é gerado automaticamente.
 2. **Atualizar Produtos:** Atualiza um produto da lista caso necessário.
